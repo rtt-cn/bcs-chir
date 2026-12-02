@@ -1,0 +1,22 @@
+# 编队表。师徽放在阵营文件夹下，激活标记图放在 images/ 下，同编队的棋子按「编队」列归并。
+# 颜色为该编队棋子的底部色带，用作左侧编队卡的状态色条。
+编队	阵营	显示名	中文名	师徽	兵种	激活标记	棋子数	含指挥所	指挥半径	二次激活	队属炮兵	备注	颜色
+2Cav	盟军	2 Cav	第2骑兵群	盟军/2Cav.png	骑兵	2-Cav-Order.png	9	是	8	4	0		#C09070
+106Cav	盟军	106 Cav	第106骑兵群	盟军/106Cav.jpg	骑兵	106-Cav-Order.png	5	是	5	5	0		#90C0A8
+35Inf	盟军	35 Inf	第35步兵师	盟军/35Inf.png	步兵	35-ID-Order.png	15	是	6	5	2		#D05048
+79Inf	盟军	79 Inf	第79步兵师	盟军/79Inf.png	步兵	79-ID-Order.png	23	是	10	6	4		#A06090
+CCA4	盟军	CCA/4	第4装甲师A战斗群	盟军/4AD.png	装甲战斗群	CCA-4-Order.png	20	是	12	3	2		#4060A0
+CCB4	盟军	CCB/4	第4装甲师B战斗群	盟军/4AD.png	装甲战斗群	CCB-4-Order.png	8	是	5	3	1		#E8A800
+CCR4	盟军	CCR/4	第4装甲师R战斗群	盟军/4AD.png	装甲战斗群	CCR-4-Order.png	10	是	5	4	1		#C00020
+CCB6	盟军	CCB/6	第6装甲师B战斗群	盟军/CCB6.png	装甲战斗群	CCB-6-Order.png	7	是	5	4	1		#F0E898
+Dio2	盟军	Dio/2	法军第2师	盟军/Dio2.png	步兵	Dio-2-Order.png	9	是	5	4	1		#D87848
+独立	盟军	Idp	独立单位		独立		8	否					#88A810
+11Pz	轴心	11 Pz	第11装甲师	轴心/11Pz.jpg	装甲	11-Pz-Order.png	20	是	12	4	2		#4060A0
+111Pz	轴心	111 Pz	第111装甲旅	轴心/111Pz.jpg	装甲	111-Pz-Order.png	15	是	8	5	0		#C09070
+113Pz	轴心	113 Pz	第113装甲旅	轴心/111Pz.jpg	装甲	113-Pz-Orde.png	15	是	8	5	0		#90C0A8
+15PG	轴心	15 PG	第15装甲掷弹兵师	轴心/15PG.png	装甲掷弹兵	15-Pg-Order.png	26	是	10	5	2		#D05048
+21Pz	轴心	21 Pz	第21装甲师	轴心/21Pz.png	装甲	21-Pz-Order.png	24	是	8	5	2		#F0E898
+559Gren	轴心	559 Gren	第559掷弹兵师	轴心/559Gren.jpg	掷弹兵	559-Gr-Order.png	27	是	8	5	3		#901820
+独立	轴心	Idp	独立单位		独立		1	否					#A8A090
+Arty	盟军	Arty	自由炮兵		炮兵		4	否	0	0	0	可自由配属给任意编队的炮兵资产	#5E7F4A
+Arty	轴心	Arty	自由炮兵		炮兵		5	否	0	0	0	可自由配属给任意编队的炮兵资产	#8C4A32

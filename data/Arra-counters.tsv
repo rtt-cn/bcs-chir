@@ -1,0 +1,253 @@
+# 棋子序列。数值来自图片文件名；面标识 D=部署 M=移动 A=突击 N=常规 S=支援，保障队为 常规/失常。
+编号	阵营	编队	单位	名称	面	面标识	类别	图片	装甲	装甲类型	双重	行动	射程	移动	移动类型	兵力	兵力类型	可补员	指挥半径	二次激活	队属炮兵	备注
+106Cav_106_M	盟军	106Cav	106	106 Cav 106	单面	M	战斗单位	盟军/106Cav/106Cav_106(D1R_3M_1_16T_4Rc).png	1	红色	是	3	1	16	战术	4	侦察	否				
+106Cav_121_M	盟军	106Cav	121	106 Cav 121	单面	M	战斗单位	盟军/106Cav/106Cav_121(D1R_3M_1_16T_4Rc).png	1	红色	是	3	1	16	战术	4	侦察	否				
+106Cav_HQ_单面	盟军	106Cav	HQ	106 Cav HQ	单面	单面	指挥所	盟军/106Cav/106Cav_HQ(5_5_0_12W).png						12	卡车				5	5	0	
+106Cav_Sply_常规	盟军	106Cav	Sply	106 Cav Sply	正面	常规	保障队	盟军/106Cav/106Cav_Sply(nrm).png														
+106Cav_Sply_失常	盟军	106Cav	Sply	106 Cav Sply	反面	失常	保障队	盟军/106Cav/106Cav_Sply(gst).png														
+2Cav_2_M	盟军	2Cav	2	2 Cav 2	单面	M	战斗单位	盟军/2Cav/2Cav_2(D1R_4M_1_16T_4Rc).png	1	红色	是	4	1	16	战术	4	侦察	否				
+2Cav_42_A_M	盟军	2Cav	42_A	2 Cav 42/A	单面	M	战斗单位	盟军/2Cav/2Cav_42_A(D1R_4M_1_16T_1Rc).png	1	红色	是	4	1	16	战术	1	侦察	否				
+2Cav_42_B_M	盟军	2Cav	42_B	2 Cav 42/B	单面	M	战斗单位	盟军/2Cav/2Cav_42_B(D1R_4M_1_16T_1Rc).png	1	红色	是	4	1	16	战术	1	侦察	否				
+2Cav_42_C_M	盟军	2Cav	42_C	2 Cav 42/C	单面	M	战斗单位	盟军/2Cav/2Cav_42_C(D1R_4M_1_16T_1Rc).png	1	红色	是	4	1	16	战术	1	侦察	否				
+2Cav_42_EF_D	盟军	2Cav	42_EF	2 Cav 42/EF	正面	D	战斗单位	盟军/2Cav/2Cav_42_EF(2R_3D_1_6T_1H).png	2	红色	否	3	1	6	战术	1	硬	否				
+2Cav_42_EF_M	盟军	2Cav	42_EF	2 Cav 42/EF	反面	M	战斗单位	盟军/2Cav/2Cav_42_EF(1R_3M_1_16T_1H).png	1	红色	否	3	1	16	战术	1	硬	否				
+2Cav_HQ_单面	盟军	2Cav	HQ	2 Cav HQ	单面	单面	指挥所	盟军/2Cav/2Cav_HQ(8_4_0_12W).png						12	卡车				8	4	0	
+2Cav_Sply_常规	盟军	2Cav	Sply	2 Cav Sply	正面	常规	保障队	盟军/2Cav/2Cav_Sply(nrm).png														
+2Cav_Sply_失常	盟军	2Cav	Sply	2 Cav Sply	反面	失常	保障队	盟军/2Cav/2Cav_Sply(gst).png														
+35Inf_134_3_D	盟军	35Inf	134_3	35 Inf 134/3	正面	D	战斗单位	盟军/35Inf/35Inf_134_3(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+35Inf_134_3_M	盟军	35Inf	134_3	35 Inf 134/3	反面	M	战斗单位	盟军/35Inf/35Inf_134_3(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+35Inf_137_1_D	盟军	35Inf	137_1	35 Inf 137/1	正面	D	战斗单位	盟军/35Inf/35Inf_137_1(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+35Inf_137_1_M	盟军	35Inf	137_1	35 Inf 137/1	反面	M	战斗单位	盟军/35Inf/35Inf_137_1(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+35Inf_137_2_D	盟军	35Inf	137_2	35 Inf 137/2	正面	D	战斗单位	盟军/35Inf/35Inf_137_2(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+35Inf_137_2_M	盟军	35Inf	137_2	35 Inf 137/2	反面	M	战斗单位	盟军/35Inf/35Inf_137_2(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+35Inf_137_3_D	盟军	35Inf	137_3	35 Inf 137/3	正面	D	战斗单位	盟军/35Inf/35Inf_137_3(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+35Inf_137_3_M	盟军	35Inf	137_3	35 Inf 137/3	反面	M	战斗单位	盟军/35Inf/35Inf_137_3(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+35Inf_320_1_D	盟军	35Inf	320_1	35 Inf 320/1	正面	D	战斗单位	盟军/35Inf/35Inf_320_1(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+35Inf_320_1_M	盟军	35Inf	320_1	35 Inf 320/1	反面	M	战斗单位	盟军/35Inf/35Inf_320_1(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+35Inf_654_S	盟军	35Inf	654	35 Inf 654	单面	S	战斗单位	盟军/35Inf/35Inf_654(3L_S_2_S_2).png	3	受限	否	0	2	0	固定	2	普通	否				
+35Inf_737_S	盟军	35Inf	737	35 Inf 737	单面	S	战斗单位	盟军/35Inf/35Inf_737(3R_S_1_S_3H).png	3	红色	否	0	1	0	固定	3	硬	否				
+35Inf_HQ_单面	盟军	35Inf	HQ	35 Inf HQ	单面	单面	指挥所	盟军/35Inf/35Inf_HQ(6_5_2_8W).png						8	卡车				6	5	2	
+35Inf_Sply_常规	盟军	35Inf	Sply	35 Inf Sply	正面	常规	保障队	盟军/35Inf/35Inf_Sply(nrm).png														
+35Inf_Sply_失常	盟军	35Inf	Sply	35 Inf Sply	反面	失常	保障队	盟军/35Inf/35Inf_Sply(gst).png														
+79Inf_313_1_D	盟军	79Inf	313_1	79 Inf 313/1	正面	D	战斗单位	盟军/79Inf/79Inf_313_1(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_313_1_M	盟军	79Inf	313_1	79 Inf 313/1	反面	M	战斗单位	盟军/79Inf/79Inf_313_1(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_313_2_D	盟军	79Inf	313_2	79 Inf 313/2	正面	D	战斗单位	盟军/79Inf/79Inf_313_2(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_313_2_M	盟军	79Inf	313_2	79 Inf 313/2	反面	M	战斗单位	盟军/79Inf/79Inf_313_2(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_313_3_D	盟军	79Inf	313_3	79 Inf 313/3	正面	D	战斗单位	盟军/79Inf/79Inf_313_3(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_313_3_M	盟军	79Inf	313_3	79 Inf 313/3	反面	M	战斗单位	盟军/79Inf/79Inf_313_3(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_314_1_D	盟军	79Inf	314_1	79 Inf 314/1	正面	D	战斗单位	盟军/79Inf/79Inf_314_1(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_314_1_M	盟军	79Inf	314_1	79 Inf 314/1	反面	M	战斗单位	盟军/79Inf/79Inf_314_1(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_314_2_D	盟军	79Inf	314_2	79 Inf 314/2	正面	D	战斗单位	盟军/79Inf/79Inf_314_2(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_314_2_M	盟军	79Inf	314_2	79 Inf 314/2	反面	M	战斗单位	盟军/79Inf/79Inf_314_2(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_314_3_D	盟军	79Inf	314_3	79 Inf 314/3	正面	D	战斗单位	盟军/79Inf/79Inf_314_3(A_4D_0_4L_6).png	0	突击箭头	否	4	0	4	徒步	6	普通	否				
+79Inf_314_3_M	盟军	79Inf	314_3	79 Inf 314/3	反面	M	战斗单位	盟军/79Inf/79Inf_314_3(N_3M_0_8L_6).png	0	无备	否	3	0	8	徒步	6	普通	否				
+79Inf_315_1_D	盟军	79Inf	315_1	79 Inf 315/1	正面	D	战斗单位	盟军/79Inf/79Inf_315_1(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_315_1_M	盟军	79Inf	315_1	79 Inf 315/1	反面	M	战斗单位	盟军/79Inf/79Inf_315_1(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_315_2_D	盟军	79Inf	315_2	79 Inf 315/2	正面	D	战斗单位	盟军/79Inf/79Inf_315_2(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_315_2_M	盟军	79Inf	315_2	79 Inf 315/2	反面	M	战斗单位	盟军/79Inf/79Inf_315_2(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_315_3_D	盟军	79Inf	315_3	79 Inf 315/3	正面	D	战斗单位	盟军/79Inf/79Inf_315_3(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+79Inf_315_3_M	盟军	79Inf	315_3	79 Inf 315/3	反面	M	战斗单位	盟军/79Inf/79Inf_315_3(N_2M_0_8L_6).png	0	无备	否	2	0	8	徒步	6	普通	否				
+79Inf_749_S	盟军	79Inf	749	79 Inf 749	单面	S	战斗单位	盟军/79Inf/79Inf_749(3R_S_1_S_6H).png	3	红色	否	0	1	0	固定	6	硬	否				
+79Inf_773_S	盟军	79Inf	773	79 Inf 773	单面	S	战斗单位	盟军/79Inf/79Inf_773(3L_S_2_S_3).png	3	受限	否	0	2	0	固定	3	普通	否				
+79Inf_HQ_单面	盟军	79Inf	HQ	79 Inf HQ	单面	单面	指挥所	盟军/79Inf/79Inf_HQ(10_6_4_8W).png						8	卡车				10	6	4	
+79Inf_Sply_常规	盟军	79Inf	Sply	79 Inf Sply	正面	常规	保障队	盟军/79Inf/79Inf_Sply(nrm).png														
+79Inf_Sply_失常	盟军	79Inf	Sply	79 Inf Sply	反面	失常	保障队	盟军/79Inf/79Inf_Sply(gst).png														
+CCA4_10_D	盟军	CCA4	10	CCA/4 10	正面	D	战斗单位	盟军/CCA4/CCA4_10(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+CCA4_10_M	盟军	CCA4	10	CCA/4 10	反面	M	战斗单位	盟军/CCA4/CCA4_10(A_4M_0_16T_4).png	0	突击箭头	否	4	0	16	战术	4	普通	否				
+CCA4_166_D	盟军	CCA4	166	CCA/4 166	正面	D	战斗单位	盟军/CCA4/CCA4_166(A_2D_0_4L_4).png	0	突击箭头	否	2	0	4	徒步	4	普通	否				
+CCA4_166_M	盟军	CCA4	166	CCA/4 166	反面	M	战斗单位	盟军/CCA4/CCA4_166(N_1M_0_12W_4).png	0	无备	否	1	0	12	卡车	4	普通	否				
+CCA4_25_M	盟军	CCA4	25	CCA/4 25	单面	M	战斗单位	盟军/CCA4/CCA4_25(D1R_4M_1_16T_4Rc).png	1	红色	是	4	1	16	战术	4	侦察	否				
+CCA4_37_D	盟军	CCA4	37	CCA/4 37	正面	D	战斗单位	盟军/CCA4/CCA4_37(3R_5D_2_5T_3H).png	3	红色	否	5	2	5	战术	3	硬	否				
+CCA4_37_M	盟军	CCA4	37	CCA/4 37	反面	M	战斗单位	盟军/CCA4/CCA4_37(2R_5M_1_14T_3H).png	2	红色	否	5	1	14	战术	3	硬	否				
+CCA4_37_A_D	盟军	CCA4	37_A	CCA/4 37/A	正面	D	战斗单位	盟军/CCA4/CCA4_37_A(3R_5D_2_5T_2H).png	3	红色	否	5	2	5	战术	2	硬	否				
+CCA4_37_A_M	盟军	CCA4	37_A	CCA/4 37/A	反面	M	战斗单位	盟军/CCA4/CCA4_37_A(2R_5M_1_14T_2H).png	2	红色	否	5	1	14	战术	2	硬	否				
+CCA4_37_B_D	盟军	CCA4	37_B	CCA/4 37/B	正面	D	战斗单位	盟军/CCA4/CCA4_37_B(3R_5D_2_5T_2H).png	3	红色	否	5	2	5	战术	2	硬	否				
+CCA4_37_B_M	盟军	CCA4	37_B	CCA/4 37/B	反面	M	战斗单位	盟军/CCA4/CCA4_37_B(2R_5M_1_14T_2H).png	2	红色	否	5	1	14	战术	2	硬	否				
+CCA4_53_D	盟军	CCA4	53	CCA/4 53	正面	D	战斗单位	盟军/CCA4/CCA4_53(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+CCA4_53_M	盟军	CCA4	53	CCA/4 53	反面	M	战斗单位	盟军/CCA4/CCA4_53(A_4M_0_16T_4).png	0	突击箭头	否	4	0	16	战术	4	普通	否				
+CCA4_53_B_D	盟军	CCA4	53_B	CCA/4 53/B	正面	D	战斗单位	盟军/CCA4/CCA4_53_B(A_4D_0_4L_2).png	0	突击箭头	否	4	0	4	徒步	2	普通	否				
+CCA4_53_B_M	盟军	CCA4	53_B	CCA/4 53/B	反面	M	战斗单位	盟军/CCA4/CCA4_53_B(A_4M_0_16T_2).png	0	突击箭头	否	4	0	16	战术	2	普通	否				
+CCA4_704_C_D	盟军	CCA4	704_C	CCA/4 704/C	正面	D	战斗单位	盟军/CCA4/CCA4_704_C(3L_5D_2_6T_1).png	3	受限	否	5	2	6	战术	1	普通	否				
+CCA4_704_C_M	盟军	CCA4	704_C	CCA/4 704/C	反面	M	战斗单位	盟军/CCA4/CCA4_704_C(2L_5M_1_16T_1).png	2	受限	否	5	1	16	战术	1	普通	否				
+CCA4_HQ_单面	盟军	CCA4	HQ	CCA/4 HQ	单面	单面	指挥所	盟军/CCA4/CCA4_HQ(12_3_2_12W).png						12	卡车				12	3	2	
+CCA4_Sply_常规	盟军	CCA4	Sply	CCA/4 Sply	正面	常规	保障队	盟军/CCA4/CCA4_Sply(nrm).png														
+CCA4_Sply_失常	盟军	CCA4	Sply	CCA/4 Sply	反面	失常	保障队	盟军/CCA4/CCA4_Sply(gst).png														
+CCB4_25_B_M	盟军	CCB4	25_B	CCB/4 25/B	单面	M	战斗单位	盟军/CCB4/CCB4_25_B(D1R_4M_1_16T_1Rc).png	1	红色	是	4	1	16	战术	1	侦察	否				
+CCB4_Conley_D	盟军	CCB4	Conley	CCB/4 Conley	正面	D	战斗单位	盟军/CCB4/CCB4_Conley(D3R_4D_2_5T_6H).png	3	红色	是	4	2	5	战术	6	硬	否				
+CCB4_Conley_M	盟军	CCB4	Conley	CCB/4 Conley	反面	M	战斗单位	盟军/CCB4/CCB4_Conley(D2R_4M_1_14T_6H).png	2	红色	是	4	1	14	战术	6	硬	否				
+CCB4_HQ_单面	盟军	CCB4	HQ	CCB/4 HQ	单面	单面	指挥所	盟军/CCB4/CCB4_HQ(5_3_1_12W).png						12	卡车				5	3	1	
+CCB4_Sply_常规	盟军	CCB4	Sply	CCB/4 Sply	正面	常规	保障队	盟军/CCB4/CCB4_Sply(nrm).png														
+CCB4_Sply_失常	盟军	CCB4	Sply	CCB/4 Sply	反面	失常	保障队	盟军/CCB4/CCB4_Sply(gst).png														
+CCB4_Withers_D	盟军	CCB4	Withers	CCB/4 Withers	正面	D	战斗单位	盟军/CCB4/CCB4_Withers(D3R_4D_1_5T_6).png	3	红色	是	4	1	5	战术	6	普通	否				
+CCB4_Withers_M	盟军	CCB4	Withers	CCB/4 Withers	反面	M	战斗单位	盟军/CCB4/CCB4_Withers(D2R_4M_1_14T_6).png	2	红色	是	4	1	14	战术	6	普通	否				
+CCB6_44_D	盟军	CCB6	44	CCB/6 44	正面	D	战斗单位	盟军/CCB6/CCB6_44(D3R_4D_1_5T_6).png	3	红色	是	4	1	5	战术	6	普通	否				
+CCB6_44_M	盟军	CCB6	44	CCB/6 44	反面	M	战斗单位	盟军/CCB6/CCB6_44(D2R_4M_1_14T_6).png	2	红色	是	4	1	14	战术	6	普通	否				
+CCB6_69_D	盟军	CCB6	69	CCB/6 69	正面	D	战斗单位	盟军/CCB6/CCB6_69(D3R_4D_2_5T_6H).png	3	红色	是	4	2	5	战术	6	硬	否				
+CCB6_69_M	盟军	CCB6	69	CCB/6 69	反面	M	战斗单位	盟军/CCB6/CCB6_69(D2R_4M_1_14T_6H).png	2	红色	是	4	1	14	战术	6	硬	否				
+CCB6_HQ_单面	盟军	CCB6	HQ	CCB/6 HQ	单面	单面	指挥所	盟军/CCB6/CCB6_HQ(5_4_1_12W).png						12	卡车				5	4	1	
+CCB6_Sply_常规	盟军	CCB6	Sply	CCB/6 Sply	正面	常规	保障队	盟军/CCB6/CCB6_Sply(nrm).png														
+CCB6_Sply_失常	盟军	CCB6	Sply	CCB/6 Sply	反面	失常	保障队	盟军/CCB6/CCB6_Sply(gst).png														
+CCR4_10_C_D	盟军	CCR4	10_C	CCR/4 10/C	正面	D	战斗单位	盟军/CCR4/CCR4_10_C(A_4D_0_4L_2).png	0	突击箭头	否	4	0	4	徒步	2	普通	否				
+CCR4_10_C_M	盟军	CCR4	10_C	CCR/4 10/C	反面	M	战斗单位	盟军/CCR4/CCR4_10_C(A_4M_0_16T_2).png	0	突击箭头	否	4	0	16	战术	2	普通	否				
+CCR4_166_B_D	盟军	CCR4	166_B	CCR/4 166/B	正面	D	战斗单位	盟军/CCR4/CCR4_166_B(A_2D_0_4L_2).png	0	突击箭头	否	2	0	4	徒步	2	普通	否				
+CCR4_166_B_M	盟军	CCR4	166_B	CCR/4 166/B	反面	M	战斗单位	盟军/CCR4/CCR4_166_B(N_1M_0_12W_2).png	0	无备	否	1	0	12	卡车	2	普通	否				
+CCR4_35_D	盟军	CCR4	35	CCR/4 35	正面	D	战斗单位	盟军/CCR4/CCR4_35(3R_4D_2_5T_6H).png	3	红色	否	4	2	5	战术	6	硬	否				
+CCR4_35_M	盟军	CCR4	35	CCR/4 35	反面	M	战斗单位	盟军/CCR4/CCR4_35(2R_4M_1_14T_6H).png	2	红色	否	4	1	14	战术	6	硬	否				
+CCR4_704_B_S	盟军	CCR4	704_B	CCR/4 704/B	单面	S	战斗单位	盟军/CCR4/CCR4_704_B(3L_S_3_S_1).png	3	受限	否	0	3	0	固定	1	普通	否				
+CCR4_HQ_单面	盟军	CCR4	HQ	CCR/4 HQ	单面	单面	指挥所	盟军/CCR4/CCR4_HQ(5_4_1_12W).png						12	卡车				5	4	1	
+CCR4_Sply_常规	盟军	CCR4	Sply	CCR/4 Sply	正面	常规	保障队	盟军/CCR4/CCR4_Sply(nrm).png														
+CCR4_Sply_失常	盟军	CCR4	Sply	CCR/4 Sply	反面	失常	保障队	盟军/CCR4/CCR4_Sply(gst).png														
+Dio2_HQ_单面	盟军	Dio2	HQ	Dio/2 HQ	单面	单面	指挥所	盟军/Dio2/Dio2_HQ(5_4_1_12W).png						12	卡车				5	4	1	
+Dio2_Noiret_D	盟军	Dio2	Noiret	Dio/2 Noiret	正面	D	战斗单位	盟军/Dio2/Dio2_Noiret(D3R_4D_2_5T_4H).png	3	红色	是	4	2	5	战术	4	硬	否				
+Dio2_Noiret_M	盟军	Dio2	Noiret	Dio/2 Noiret	反面	M	战斗单位	盟军/Dio2/Dio2_Noiret(D2R_4M_1_14T_4H).png	2	红色	是	4	1	14	战术	4	硬	否				
+Dio2_Quilchni_D	盟军	Dio2	Quilchni	Dio/2 Quilchni	正面	D	战斗单位	盟军/Dio2/Dio2_Quilchni(D3R_4D_1_5T_4).png	3	红色	是	4	1	5	战术	4	普通	否				
+Dio2_Quilchni_M	盟军	Dio2	Quilchni	Dio/2 Quilchni	反面	M	战斗单位	盟军/Dio2/Dio2_Quilchni(D2R_4M_1_14T_4).png	2	红色	是	4	1	14	战术	4	普通	否				
+Dio2_Rouvlls_D	盟军	Dio2	Rouvlls	Dio/2 Rouvlls	正面	D	战斗单位	盟军/Dio2/Dio2_Rouvlls(D3R_4D_2_5T_4H).png	3	红色	是	4	2	5	战术	4	硬	否				
+Dio2_Rouvlls_M	盟军	Dio2	Rouvlls	Dio/2 Rouvlls	反面	M	战斗单位	盟军/Dio2/Dio2_Rouvlls(D2R_4M_1_14T_4H).png	2	红色	是	4	1	14	战术	4	硬	否				
+Dio2_Sply_常规	盟军	Dio2	Sply	Dio/2 Sply	正面	常规	保障队	盟军/Dio2/Dio2_Sply(nrm).png														
+Dio2_Sply_失常	盟军	Dio2	Sply	Dio/2 Sply	反面	失常	保障队	盟军/Dio2/Dio2_Sply(gst).png														
+独立_320_2_D	盟军	独立	320_2	Idp 320/2	正面	D	战斗单位	盟军/独立/Idp_320_2(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+独立_320_2_M	盟军	独立	320_2	Idp 320/2	反面	M	战斗单位	盟军/独立/Idp_320_2(A_2M_0_12W_6).png	0	突击箭头	否	2	0	12	卡车	6	普通	否				
+独立_320_3_D	盟军	独立	320_3	Idp 320/3	正面	D	战斗单位	盟军/独立/Idp_320_3(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+独立_320_3_M	盟军	独立	320_3	Idp 320/3	反面	M	战斗单位	盟军/独立/Idp_320_3(A_2M_0_12W_6).png	0	突击箭头	否	2	0	12	卡车	6	普通	否				
+独立_602_D	盟军	独立	602	Idp 602	正面	D	战斗单位	盟军/独立/Idp_602(3L_4D_3_6T_3).png	3	受限	否	4	3	6	战术	3	普通	否				
+独立_602_M	盟军	独立	602	Idp 602	反面	M	战斗单位	盟军/独立/Idp_602(2L_4M_2_16T_3).png	2	受限	否	4	2	16	战术	3	普通	否				
+独立_691_D	盟军	独立	691	Idp 691	正面	D	战斗单位	盟军/独立/Idp_691(3L_3D_1_2W_2).png	3	受限	否	3	1	2	卡车	2	普通	否				
+独立_691_M	盟军	独立	691	Idp 691	反面	M	战斗单位	盟军/独立/Idp_691(2L_3M_1_12W_2).png	2	受限	否	3	1	12	卡车	2	普通	否				
+111Pz_16_I_D	轴心	111Pz	16_I	111 Pz 16/I	正面	D	战斗单位	轴心/111Pz/111Pz_16_I(5R_3D_3_4T_4H).png	5	红色	否	3	3	4	战术	4	硬	否				
+111Pz_16_I_M	轴心	111Pz	16_I	111 Pz 16/I	反面	M	战斗单位	轴心/111Pz/111Pz_16_I(4R_3M_2_16T_4H).png	4	红色	否	3	2	16	战术	4	硬	否				
+111Pz_2111_D	轴心	111Pz	2111	111 Pz 2111	正面	D	战斗单位	轴心/111Pz/111Pz_2111(4R_3D_2_4T_4H).png	4	红色	否	3	2	4	战术	4	硬	否				
+111Pz_2111_M	轴心	111Pz	2111	111 Pz 2111	反面	M	战斗单位	轴心/111Pz/111Pz_2111(3R_3M_1_14T_4H).png	3	红色	否	3	1	14	战术	4	硬	否				
+111Pz_2111Pio_D	轴心	111Pz	2111Pio	111 Pz 2111Pio	正面	D	战斗单位	轴心/111Pz/111Pz_2111Pio(A_3D_0_4L_2).png	0	突击箭头	否	3	0	4	徒步	2	普通	否				
+111Pz_2111Pio_M	轴心	111Pz	2111Pio	111 Pz 2111Pio	反面	M	战斗单位	轴心/111Pz/111Pz_2111Pio(N_2M_0_10W_2).png	0	无备	否	2	0	10	卡车	2	普通	否				
+111Pz_2111StG_S	轴心	111Pz	2111StG	111 Pz 2111StG	正面	S	战斗单位	轴心/111Pz/111Pz_2111StG(3R_S_2_S_1H).png	3	红色	否	0	2	0	固定	1	硬	否				
+111Pz_2111StG_M	轴心	111Pz	2111StG	111 Pz 2111StG	反面	M	战斗单位	轴心/111Pz/111Pz_2111StG(2L_3M_1_14T_1H).png	2	受限	否	3	1	14	战术	1	硬	否				
+111Pz_2111_I_D	轴心	111Pz	2111_I	111 Pz 2111/I	正面	D	战斗单位	轴心/111Pz/111Pz_2111_I(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+111Pz_2111_I_M	轴心	111Pz	2111_I	111 Pz 2111/I	反面	M	战斗单位	轴心/111Pz/111Pz_2111_I(A_2M_0_10W_6).png	0	突击箭头	否	2	0	10	卡车	6	普通	否				
+111Pz_2111_II_D	轴心	111Pz	2111_II	111 Pz 2111/II	正面	D	战斗单位	轴心/111Pz/111Pz_2111_II(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+111Pz_2111_II_M	轴心	111Pz	2111_II	111 Pz 2111/II	反面	M	战斗单位	轴心/111Pz/111Pz_2111_II(A_2M_0_10W_6).png	0	突击箭头	否	2	0	10	卡车	6	普通	否				
+111Pz_HQ_单面	轴心	111Pz	HQ	111 Pz HQ	单面	单面	指挥所	轴心/111Pz/111Pz_HQ(8_5_0_10W).png						10	卡车				8	5	0	
+111Pz_Sply_常规	轴心	111Pz	Sply	111 Pz Sply	正面	常规	保障队	轴心/111Pz/111Pz_Sply(nrm).png														
+111Pz_Sply_失常	轴心	111Pz	Sply	111 Pz Sply	反面	失常	保障队	轴心/111Pz/111Pz_Sply(gst).png														
+113Pz_130_I_D	轴心	113Pz	130_I	113 Pz 130/I	正面	D	战斗单位	轴心/113Pz/113Pz_130_I(5R_3D_3_4T_4H).png	5	红色	否	3	3	4	战术	4	硬	否				
+113Pz_130_I_M	轴心	113Pz	130_I	113 Pz 130/I	反面	M	战斗单位	轴心/113Pz/113Pz_130_I(4R_3M_2_16T_4H).png	4	红色	否	3	2	16	战术	4	硬	否				
+113Pz_2113_D	轴心	113Pz	2113	113 Pz 2113	正面	D	战斗单位	轴心/113Pz/113Pz_2113(4R_3D_2_4T_4H).png	4	红色	否	3	2	4	战术	4	硬	否				
+113Pz_2113_M	轴心	113Pz	2113	113 Pz 2113	反面	M	战斗单位	轴心/113Pz/113Pz_2113(3R_3M_1_14T_4H).png	3	红色	否	3	1	14	战术	4	硬	否				
+113Pz_2113Pio_D	轴心	113Pz	2113Pio	113 Pz 2113Pio	正面	D	战斗单位	轴心/113Pz/113Pz_2113Pio(A_3D_0_4L_2).png	0	突击箭头	否	3	0	4	徒步	2	普通	否				
+113Pz_2113Pio_M	轴心	113Pz	2113Pio	113 Pz 2113Pio	反面	M	战斗单位	轴心/113Pz/113Pz_2113Pio(N_2M_0_10W_2).png	0	无备	否	2	0	10	卡车	2	普通	否				
+113Pz_2113StG_S	轴心	113Pz	2113StG	113 Pz 2113StG	正面	S	战斗单位	轴心/113Pz/113Pz_2113StG(3R_S_2_S_1H).png	3	红色	否	0	2	0	固定	1	硬	否				
+113Pz_2113StG_M	轴心	113Pz	2113StG	113 Pz 2113StG	反面	M	战斗单位	轴心/113Pz/113Pz_2113StG(2L_3M_1_14T_1H).png	2	受限	否	3	1	14	战术	1	硬	否				
+113Pz_2113_I_D	轴心	113Pz	2113_I	113 Pz 2113/I	正面	D	战斗单位	轴心/113Pz/113Pz_2113_I(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+113Pz_2113_I_M	轴心	113Pz	2113_I	113 Pz 2113/I	反面	M	战斗单位	轴心/113Pz/113Pz_2113_I(A_2M_0_10W_6).png	0	突击箭头	否	2	0	10	卡车	6	普通	否				
+113Pz_2113_II_D	轴心	113Pz	2113_II	113 Pz 2113/II	正面	D	战斗单位	轴心/113Pz/113Pz_2113_II(A_3D_0_4L_6).png	0	突击箭头	否	3	0	4	徒步	6	普通	否				
+113Pz_2113_II_M	轴心	113Pz	2113_II	113 Pz 2113/II	反面	M	战斗单位	轴心/113Pz/113Pz_2113_II(A_2M_0_10W_6).png	0	突击箭头	否	2	0	10	卡车	6	普通	否				
+113Pz_HQ_单面	轴心	113Pz	HQ	113 Pz HQ	单面	单面	指挥所	轴心/113Pz/113Pz_HQ(8_5_0_10W).png						10	卡车				8	5	0	
+113Pz_Sply_常规	轴心	113Pz	Sply	113 Pz Sply	正面	常规	保障队	轴心/113Pz/113Pz_Sply(nrm).png														
+113Pz_Sply_失常	轴心	113Pz	Sply	113 Pz Sply	反面	失常	保障队	轴心/113Pz/113Pz_Sply(gst).png														
+11Pz_11_M	轴心	11Pz	11	11 Pz 11	单面	M	战斗单位	轴心/11Pz/11Pz_11(D1R_4M_1_16T_4Rc).png	1	红色	是	4	1	16	战术	4	侦察	否				
+11Pz_110_I_D	轴心	11Pz	110_I	11 Pz 110/I	正面	D	战斗单位	轴心/11Pz/11Pz_110_I(A_4D_0_4L_3).png	0	突击箭头	否	4	0	4	徒步	3	普通	否				
+11Pz_110_I_M	轴心	11Pz	110_I	11 Pz 110/I	反面	M	战斗单位	轴心/11Pz/11Pz_110_I(A_4M_0_16T_3).png	0	突击箭头	否	4	0	16	战术	3	普通	否				
+11Pz_110_II_D	轴心	11Pz	110_II	11 Pz 110/II	正面	D	战斗单位	轴心/11Pz/11Pz_110_II(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+11Pz_110_II_M	轴心	11Pz	110_II	11 Pz 110/II	反面	M	战斗单位	轴心/11Pz/11Pz_110_II(A_3M_0_10W_4).png	0	突击箭头	否	3	0	10	卡车	4	普通	否				
+11Pz_111_I_D	轴心	11Pz	111_I	11 Pz 111/I	正面	D	战斗单位	轴心/11Pz/11Pz_111_I(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+11Pz_111_I_M	轴心	11Pz	111_I	11 Pz 111/I	反面	M	战斗单位	轴心/11Pz/11Pz_111_I(A_3M_0_10W_4).png	0	突击箭头	否	3	0	10	卡车	4	普通	否				
+11Pz_111_II_D	轴心	11Pz	111_II	11 Pz 111/II	正面	D	战斗单位	轴心/11Pz/11Pz_111_II(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+11Pz_111_II_M	轴心	11Pz	111_II	11 Pz 111/II	反面	M	战斗单位	轴心/11Pz/11Pz_111_II(A_3M_0_10W_4).png	0	突击箭头	否	3	0	10	卡车	4	普通	否				
+11Pz_115_D	轴心	11Pz	115	11 Pz 115	正面	D	战斗单位	轴心/11Pz/11Pz_115(A_3D_0_4L_3).png	0	突击箭头	否	3	0	4	徒步	3	普通	否				
+11Pz_115_M	轴心	11Pz	115	11 Pz 115	反面	M	战斗单位	轴心/11Pz/11Pz_115(N_2M_0_10W_3).png	0	无备	否	2	0	10	卡车	3	普通	否				
+11Pz_15_I_D	轴心	11Pz	15_I	11 Pz 15/I	正面	D	战斗单位	轴心/11Pz/11Pz_15_I(5R_4D_3_4T_2H).png	5	红色	否	4	3	4	战术	2	硬	否				
+11Pz_15_I_M	轴心	11Pz	15_I	11 Pz 15/I	反面	M	战斗单位	轴心/11Pz/11Pz_15_I(4R_4M_2_16T_2H).png	4	红色	否	4	2	16	战术	2	硬	否				
+11Pz_15_II_D	轴心	11Pz	15_II	11 Pz 15/II	正面	D	战斗单位	轴心/11Pz/11Pz_15_II(4R_4D_2_4T_2H).png	4	红色	否	4	2	4	战术	2	硬	否				
+11Pz_15_II_M	轴心	11Pz	15_II	11 Pz 15/II	反面	M	战斗单位	轴心/11Pz/11Pz_15_II(3R_4M_1_14T_2H).png	3	红色	否	4	1	14	战术	2	硬	否				
+11Pz_209_D	轴心	11Pz	209	11 Pz 209	正面	D	战斗单位	轴心/11Pz/11Pz_209(A_4D_0_4L_3).png	0	突击箭头	否	4	0	4	徒步	3	普通	否				
+11Pz_209_M	轴心	11Pz	209	11 Pz 209	反面	M	战斗单位	轴心/11Pz/11Pz_209(N_3M_0_10W_3).png	0	无备	否	3	0	10	卡车	3	普通	否				
+11Pz_HQ_单面	轴心	11Pz	HQ	11 Pz HQ	单面	单面	指挥所	轴心/11Pz/11Pz_HQ(12_4_2_12W).png						12	卡车				12	4	2	
+11Pz_Sply_常规	轴心	11Pz	Sply	11 Pz Sply	正面	常规	保障队	轴心/11Pz/11Pz_Sply(nrm).png														
+11Pz_Sply_失常	轴心	11Pz	Sply	11 Pz Sply	反面	失常	保障队	轴心/11Pz/11Pz_Sply(gst).png														
+15PG_104_I_D	轴心	15PG	104_I	15 PG 104/I	正面	D	战斗单位	轴心/15PG/15PG_104_I(A_4D_0_4L_5).png	0	突击箭头	否	4	0	4	徒步	5	普通	否				
+15PG_104_I_M	轴心	15PG	104_I	15 PG 104/I	反面	M	战斗单位	轴心/15PG/15PG_104_I(A_3M_0_10W_5).png	0	突击箭头	否	3	0	10	卡车	5	普通	否				
+15PG_104_II_D	轴心	15PG	104_II	15 PG 104/II	正面	D	战斗单位	轴心/15PG/15PG_104_II(A_4D_0_4L_5).png	0	突击箭头	否	4	0	4	徒步	5	普通	否				
+15PG_104_II_M	轴心	15PG	104_II	15 PG 104/II	反面	M	战斗单位	轴心/15PG/15PG_104_II(A_3M_0_10W_5).png	0	突击箭头	否	3	0	10	卡车	5	普通	否				
+15PG_104_III_D	轴心	15PG	104_III	15 PG 104/III	正面	D	战斗单位	轴心/15PG/15PG_104_III(A_4D_0_4L_5).png	0	突击箭头	否	4	0	4	徒步	5	普通	否				
+15PG_104_III_M	轴心	15PG	104_III	15 PG 104/III	反面	M	战斗单位	轴心/15PG/15PG_104_III(A_3M_0_10W_5).png	0	突击箭头	否	3	0	10	卡车	5	普通	否				
+15PG_115_M	轴心	15PG	115	15 PG 115	单面	M	战斗单位	轴心/15PG/15PG_115(D1R_4M_1_16T_4Rc).png	1	红色	是	4	1	16	战术	4	侦察	否				
+15PG_115_III_D	轴心	15PG	115_III	15 PG 115/III	正面	D	战斗单位	轴心/15PG/15PG_115_III(A_4D_0_4L_5).png	0	突击箭头	否	4	0	4	徒步	5	普通	否				
+15PG_115_III_M	轴心	15PG	115_III	15 PG 115/III	反面	M	战斗单位	轴心/15PG/15PG_115_III(A_3M_0_10W_5).png	0	突击箭头	否	3	0	10	卡车	5	普通	否				
+15PG_33_S	轴心	15PG	33	15 PG 33	正面	S	战斗单位	轴心/15PG/15PG_33(4R_S_2_S_2H).png	4	红色	否	0	2	0	固定	2	硬	否				
+15PG_33_M	轴心	15PG	33	15 PG 33	反面	M	战斗单位	轴心/15PG/15PG_33(3L_4M_1_14T_2H).png	3	受限	否	4	1	14	战术	2	硬	否				
+15PG_33Pio_D	轴心	15PG	33Pio	15 PG 33Pio	正面	D	战斗单位	轴心/15PG/15PG_33Pio(A_4D_0_4L_3).png	0	突击箭头	否	4	0	4	徒步	3	普通	否				
+15PG_33Pio_M	轴心	15PG	33Pio	15 PG 33Pio	反面	M	战斗单位	轴心/15PG/15PG_33Pio(N_3M_0_10W_3).png	0	无备	否	3	0	10	卡车	3	普通	否				
+15PG_835_D	轴心	15PG	835	15 PG 835	正面	D	战斗单位	轴心/15PG/15PG_835(A_2D_0_4L_4).png	0	突击箭头	否	2	0	4	徒步	4	普通	否				
+15PG_835_M	轴心	15PG	835	15 PG 835	反面	M	战斗单位	轴心/15PG/15PG_835(N_1M_0_8L_4).png	0	无备	否	1	0	8	徒步	4	普通	否				
+15PG_Bkhf_16_D	轴心	15PG	Bkhf_16	15 PG Bkhf/16	正面	D	战斗单位	轴心/15PG/15PG_Bkhf_16(A_2D_0_4L_4).png	0	突击箭头	否	2	0	4	徒步	4	普通	否				
+15PG_Bkhf_16_M	轴心	15PG	Bkhf_16	15 PG Bkhf/16	反面	M	战斗单位	轴心/15PG/15PG_Bkhf_16(A_1M_0_10W_4).png	0	突击箭头	否	1	0	10	卡车	4	普通	否				
+15PG_Bkhf_16Pio_D	轴心	15PG	Bkhf_16Pio	15 PG Bkhf/16Pio	正面	D	战斗单位	轴心/15PG/15PG_Bkhf_16Pio(A_2D_0_4L_4).png	0	突击箭头	否	2	0	4	徒步	4	普通	否				
+15PG_Bkhf_16Pio_M	轴心	15PG	Bkhf_16Pio	15 PG Bkhf/16Pio	反面	M	战斗单位	轴心/15PG/15PG_Bkhf_16Pio(N_1M_0_8L_4).png	0	无备	否	1	0	8	徒步	4	普通	否				
+15PG_Bkhf_5_D	轴心	15PG	Bkhf_5	15 PG Bkhf/5	正面	D	战斗单位	轴心/15PG/15PG_Bkhf_5(A_2D_0_4L_2).png	0	突击箭头	否	2	0	4	徒步	2	普通	否				
+15PG_Bkhf_5_M	轴心	15PG	Bkhf_5	15 PG Bkhf/5	反面	M	战斗单位	轴心/15PG/15PG_Bkhf_5(N_1M_0_8L_2).png	0	无备	否	1	0	8	徒步	2	普通	否				
+15PG_HQ_单面	轴心	15PG	HQ	15 PG HQ	单面	单面	指挥所	轴心/15PG/15PG_HQ(10_5_2_10W).png						10	卡车				10	5	2	
+15PG_Lngemeir_D	轴心	15PG	Lngemeir	15 PG Lngemeir	正面	D	战斗单位	轴心/15PG/15PG_Lngemeir(A_4D_0_4L_3).png	0	突击箭头	否	4	0	4	徒步	3	普通	否				
+15PG_Lngemeir_M	轴心	15PG	Lngemeir	15 PG Lngemeir	反面	M	战斗单位	轴心/15PG/15PG_Lngemeir(N_3M_0_8L_3).png	0	无备	否	3	0	8	徒步	3	普通	否				
+15PG_Sply_常规	轴心	15PG	Sply	15 PG Sply	正面	常规	保障队	轴心/15PG/15PG_Sply(nrm).png														
+15PG_Sply_失常	轴心	15PG	Sply	15 PG Sply	反面	失常	保障队	轴心/15PG/15PG_Sply(gst).png														
+21Pz_125_I_D	轴心	21Pz	125_I	21 Pz 125/I	正面	D	战斗单位	轴心/21Pz/21Pz_125_I(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+21Pz_125_I_M	轴心	21Pz	125_I	21 Pz 125/I	反面	M	战斗单位	轴心/21Pz/21Pz_125_I(A_3M_0_12W_4).png	0	突击箭头	否	3	0	12	卡车	4	普通	否				
+21Pz_125_II_D	轴心	21Pz	125_II	21 Pz 125/II	正面	D	战斗单位	轴心/21Pz/21Pz_125_II(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+21Pz_125_II_M	轴心	21Pz	125_II	21 Pz 125/II	反面	M	战斗单位	轴心/21Pz/21Pz_125_II(A_3M_0_12W_4).png	0	突击箭头	否	3	0	12	卡车	4	普通	否				
+21Pz_192_I_D	轴心	21Pz	192_I	21 Pz 192/I	正面	D	战斗单位	轴心/21Pz/21Pz_192_I(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+21Pz_192_I_M	轴心	21Pz	192_I	21 Pz 192/I	反面	M	战斗单位	轴心/21Pz/21Pz_192_I(A_3M_0_12W_4).png	0	突击箭头	否	3	0	12	卡车	4	普通	否				
+21Pz_192_II_D	轴心	21Pz	192_II	21 Pz 192/II	正面	D	战斗单位	轴心/21Pz/21Pz_192_II(A_4D_0_4L_4).png	0	突击箭头	否	4	0	4	徒步	4	普通	否				
+21Pz_192_II_M	轴心	21Pz	192_II	21 Pz 192/II	反面	M	战斗单位	轴心/21Pz/21Pz_192_II(A_3M_0_12W_4).png	0	突击箭头	否	3	0	12	卡车	4	普通	否				
+21Pz_200_D	轴心	21Pz	200	21 Pz 200	正面	D	战斗单位	轴心/21Pz/21Pz_200(5S_4D_3_2W_1).png	5	拒止	否	4	3	2	卡车	1	普通	否				
+21Pz_200_M	轴心	21Pz	200	21 Pz 200	反面	M	战斗单位	轴心/21Pz/21Pz_200(N_3M_0_12W_1).png	0	无备	否	3	0	12	卡车	1	普通	否				
+21Pz_21_M	轴心	21Pz	21	21 Pz 21	单面	M	战斗单位	轴心/21Pz/21Pz_21(D1R_4M_1_16T_2Rc).png	1	红色	是	4	1	16	战术	2	侦察	否				
+21Pz_2112_D	轴心	21Pz	2112	21 Pz 2112	正面	D	战斗单位	轴心/21Pz/21Pz_2112(4R_3D_2_4T_2H).png	4	红色	否	3	2	4	战术	2	硬	否				
+21Pz_2112_M	轴心	21Pz	2112	21 Pz 2112	反面	M	战斗单位	轴心/21Pz/21Pz_2112(3R_3M_1_14T_2H).png	3	红色	否	3	1	14	战术	2	硬	否				
+21Pz_2112_I_D	轴心	21Pz	2112_I	21 Pz 2112/I	正面	D	战斗单位	轴心/21Pz/21Pz_2112_I(A_3D_0_4L_3).png	0	突击箭头	否	3	0	4	徒步	3	普通	否				
+21Pz_2112_I_M	轴心	21Pz	2112_I	21 Pz 2112/I	反面	M	战斗单位	轴心/21Pz/21Pz_2112_I(A_2M_0_12W_3).png	0	突击箭头	否	2	0	12	卡车	3	普通	否				
+21Pz_2112_II_D	轴心	21Pz	2112_II	21 Pz 2112/II	正面	D	战斗单位	轴心/21Pz/21Pz_2112_II(A_3D_0_4L_3).png	0	突击箭头	否	3	0	4	徒步	3	普通	否				
+21Pz_2112_II_M	轴心	21Pz	2112_II	21 Pz 2112/II	反面	M	战斗单位	轴心/21Pz/21Pz_2112_II(A_2M_0_12W_3).png	0	突击箭头	否	2	0	12	卡车	3	普通	否				
+21Pz_220_D	轴心	21Pz	220	21 Pz 220	正面	D	战斗单位	轴心/21Pz/21Pz_220(A_4D_0_4L_2).png	0	突击箭头	否	4	0	4	徒步	2	普通	否				
+21Pz_220_M	轴心	21Pz	220	21 Pz 220	反面	M	战斗单位	轴心/21Pz/21Pz_220(A_3M_0_12W_2).png	0	突击箭头	否	3	0	12	卡车	2	普通	否				
+21Pz_29_I_D	轴心	21Pz	29_I	21 Pz 29/I	正面	D	战斗单位	轴心/21Pz/21Pz_29_I(5R_3D_3_4T_1H).png	5	红色	否	3	3	4	战术	1	硬	否				
+21Pz_29_I_M	轴心	21Pz	29_I	21 Pz 29/I	反面	M	战斗单位	轴心/21Pz/21Pz_29_I(4R_3M_2_16T_1H).png	4	红色	否	3	2	16	战术	1	硬	否				
+21Pz_HQ_单面	轴心	21Pz	HQ	21 Pz HQ	单面	单面	指挥所	轴心/21Pz/21Pz_HQ(8_5_2_12W).png						12	卡车				8	5	2	
+21Pz_Sply_常规	轴心	21Pz	Sply	21 Pz Sply	正面	常规	保障队	轴心/21Pz/21Pz_Sply(nrm).png														
+21Pz_Sply_失常	轴心	21Pz	Sply	21 Pz Sply	反面	失常	保障队	轴心/21Pz/21Pz_Sply(gst).png														
+559Gren_106_1_D	轴心	559Gren	106_1	559 Gren 106/1	正面	D	战斗单位	轴心/559Gren/559Gren_106_1(D5R_3D_2_4T_6).png	5	红色	是	3	2	4	战术	6	普通	否				
+559Gren_106_1_M	轴心	559Gren	106_1	559 Gren 106/1	反面	M	战斗单位	轴心/559Gren/559Gren_106_1(D4R_3M_1_16T_6).png	4	红色	是	3	1	16	战术	6	普通	否				
+559Gren_106_2_D	轴心	559Gren	106_2	559 Gren 106/2	正面	D	战斗单位	轴心/559Gren/559Gren_106_2(D5R_3D_3_4T_3H).png	5	红色	是	3	3	4	战术	3	硬	否				
+559Gren_106_2_M	轴心	559Gren	106_2	559 Gren 106/2	反面	M	战斗单位	轴心/559Gren/559Gren_106_2(D4R_3M_2_16T_3H).png	4	红色	是	3	2	16	战术	3	硬	否				
+559Gren_1125_I_D	轴心	559Gren	1125_I	559 Gren 1125/I	正面	D	战斗单位	轴心/559Gren/559Gren_1125_I(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1125_I_M	轴心	559Gren	1125_I	559 Gren 1125/I	反面	M	战斗单位	轴心/559Gren/559Gren_1125_I(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_1125_II_D	轴心	559Gren	1125_II	559 Gren 1125/II	正面	D	战斗单位	轴心/559Gren/559Gren_1125_II(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1125_II_M	轴心	559Gren	1125_II	559 Gren 1125/II	反面	M	战斗单位	轴心/559Gren/559Gren_1125_II(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_1126_I_D	轴心	559Gren	1126_I	559 Gren 1126/I	正面	D	战斗单位	轴心/559Gren/559Gren_1126_I(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1126_I_M	轴心	559Gren	1126_I	559 Gren 1126/I	反面	M	战斗单位	轴心/559Gren/559Gren_1126_I(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_1126_II_D	轴心	559Gren	1126_II	559 Gren 1126/II	正面	D	战斗单位	轴心/559Gren/559Gren_1126_II(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1126_II_M	轴心	559Gren	1126_II	559 Gren 1126/II	反面	M	战斗单位	轴心/559Gren/559Gren_1126_II(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_1127_I_D	轴心	559Gren	1127_I	559 Gren 1127/I	正面	D	战斗单位	轴心/559Gren/559Gren_1127_I(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1127_I_M	轴心	559Gren	1127_I	559 Gren 1127/I	反面	M	战斗单位	轴心/559Gren/559Gren_1127_I(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_1127_II_D	轴心	559Gren	1127_II	559 Gren 1127/II	正面	D	战斗单位	轴心/559Gren/559Gren_1127_II(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1127_II_M	轴心	559Gren	1127_II	559 Gren 1127/II	反面	M	战斗单位	轴心/559Gren/559Gren_1127_II(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_115Fus_D	轴心	559Gren	115Fus	559 Gren 115Fus	正面	D	战斗单位	轴心/559Gren/559Gren_115Fus(A_4D_0_4L_5).png	0	突击箭头	否	4	0	4	徒步	5	普通	否				
+559Gren_115Fus_M	轴心	559Gren	115Fus	559 Gren 115Fus	反面	M	战斗单位	轴心/559Gren/559Gren_115Fus(A_3M_0_10W_5).png	0	突击箭头	否	3	0	10	卡车	5	普通	否				
+559Gren_1559_S	轴心	559Gren	1559	559 Gren 1559	单面	S	战斗单位	轴心/559Gren/559Gren_1559(3L_S_1_S_1).png	3	受限	否	0	1	0	固定	1	普通	否				
+559Gren_1559Fus_D	轴心	559Gren	1559Fus	559 Gren 1559Fus	正面	D	战斗单位	轴心/559Gren/559Gren_1559Fus(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_1559Fus_M	轴心	559Gren	1559Fus	559 Gren 1559Fus	反面	M	战斗单位	轴心/559Gren/559Gren_1559Fus(A_2M_0_10W_5).png	0	突击箭头	否	2	0	10	卡车	5	普通	否				
+559Gren_73_I_D	轴心	559Gren	73_I	559 Gren 73/I	正面	D	战斗单位	轴心/559Gren/559Gren_73_I(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_73_I_M	轴心	559Gren	73_I	559 Gren 73/I	反面	M	战斗单位	轴心/559Gren/559Gren_73_I(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_73_II_D	轴心	559Gren	73_II	559 Gren 73/II	正面	D	战斗单位	轴心/559Gren/559Gren_73_II(A_3D_0_4L_5).png	0	突击箭头	否	3	0	4	徒步	5	普通	否				
+559Gren_73_II_M	轴心	559Gren	73_II	559 Gren 73/II	反面	M	战斗单位	轴心/559Gren/559Gren_73_II(N_2M_0_8L_5).png	0	无备	否	2	0	8	徒步	5	普通	否				
+559Gren_HQ_单面	轴心	559Gren	HQ	559 Gren HQ	单面	单面	指挥所	轴心/559Gren/559Gren_HQ(8_5_3_8W).png						8	卡车				8	5	3	
+559Gren_Sply_失常	轴心	559Gren	Sply	559 Gren Sply	单面	失常	保障队	轴心/559Gren/559Gren_Sply(gst).png														
+独立_959Sec_1	轴心	独立	959Sec	Idp 959Sec	单面		战斗单位	轴心/独立/Idp_959Sec(N_U4_0_0_3).png	0	无备	否	4	0	0	—	3	普通	是				
+ARTY-盟军-A1	盟军	Arty	A1	炮兵 1	单面	常规	炮兵资产	盟军/AlliedArty1.png	0		否	0	0	0		1		否	0	0	0	可配属给任意编队
+ARTY-盟军-A2	盟军	Arty	A2	炮兵 2	单面	常规	炮兵资产	盟军/AlliedArty2.png	0		否	0	0	0		2		否	0	0	0	可配属给任意编队
+ARTY-盟军-A3	盟军	Arty	A3	炮兵 3	单面	常规	炮兵资产	盟军/AlliedArty3.png	0		否	0	0	0		3		否	0	0	0	可配属给任意编队
+ARTY-盟军-A4	盟军	Arty	A4	炮兵 4	单面	常规	炮兵资产	盟军/AlliedArty4.png	0		否	0	0	0		4		否	0	0	0	可配属给任意编队
+ARTY-轴心-G1	轴心	Arty	G1	炮兵 1	单面	常规	炮兵资产	轴心/GerArty1.png	0		否	0	0	0		1		否	0	0	0	可配属给任意编队
+ARTY-轴心-G2	轴心	Arty	G2	炮兵 2	单面	常规	炮兵资产	轴心/GerArty2.png	0		否	0	0	0		2		否	0	0	0	可配属给任意编队
+ARTY-轴心-G3	轴心	Arty	G3	炮兵 3	单面	常规	炮兵资产	轴心/GerArty3.png	0		否	0	0	0		3		否	0	0	0	可配属给任意编队
+ARTY-轴心-G4	轴心	Arty	G4	炮兵 4	单面	常规	炮兵资产	轴心/GerArty4.png	0		否	0	0	0		4		否	0	0	0	可配属给任意编队
+ARTY-轴心-G5	轴心	Arty	G5	炮兵 5	单面	常规	炮兵资产	轴心/GerArty5.png	0		否	0	0	0		5		否	0	0	0	可配属给任意编队

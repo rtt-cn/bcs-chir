@@ -1,0 +1,10 @@
+﻿地形	英文	颜色	徒步	战术	卡车	战斗	阻挡	关键
+开阔	开阔 Open	#E6E0BE	1	1	1			
+沙地	沙地 Sand	#E2C58C	1	2	4			
+丘陵	丘陵 Hill	#C89A63	1	2	3	是	是	
+稻田	稻田 Paddy	#A9C98B	2	3	P	是		
+沼泽	沼泽 Marsh	#7FA39B	All	P	P	是		
+树林	树林 Woods	#4E8B4A	1	STOP	STOP	是	是	
+城市	城市 City	#8E3B2E	1	1	1	是	是	是
+村庄	村庄 Village	#C9793F	1	1	1	是	是	
+湖泊	湖泊 Lake	#4E93CF	1	1	1			

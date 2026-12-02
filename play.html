@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta name="viewport" content="width=device-width, height=device-height, user-scalable=no, interactive-widget=resizes-content, viewport-fit=cover">
+	<meta name="theme-color" content="#e2cfab">
+	<meta charset="UTF-8">
+	<title>BCS 转折点</title>
+	<link rel="icon" href="/favicon.svg">
+	<link rel="stylesheet" href="/fonts/fonts.css">
+	<link rel="stylesheet" href="/common/client.css">
+	<link rel="stylesheet" href="play.css?v=20261202d">
+	<script defer src="/common/client.js"></script>
+	<script defer src="play.js?v=20261202d"></script>
+</head>
+<body>
+<header>
+	<div id="toolbar">
+		<details>
+			<summary aria-label="对局菜单"><img src="/images/cog.svg" alt=""></summary>
+			<menu>
+				<li><a href="info/rules.html" target="_blank">规则</a>
+				<li><a href="about.html" target="_blank">关于</a>
+				<li class="separator">
+				<li id="grid_menu" class="checked" onclick="toggle_grid()">六角格
+				<li id="roads_menu" class="unchecked" onclick="toggle_roads()">道路与格边
+				<li id="msr_menu" class="unchecked" onclick="toggle_msr()">显示主补给线
+				<li id="out_of_command_menu" class="unchecked" onclick="toggle_out_of_command()">显示脱指单位
+				<li id="safe_path_menu" class="unchecked" onclick="toggle_safe_path()">显示无安全路径
+				<li onclick="fitToWidth()">适配宽度
+				<li class="separator">
+				<li id="stack_detail_menu" class="checked" onclick="toggle_stack_detail()">堆叠详情
+				<li id="historical_weather_menu" class="unchecked" onclick="toggle_historical_weather()">使用历史天气
+				<li class="separator">
+				<li onclick="toggle_formation_panel()">显示/隐藏编队面板
+				<li onclick="toggle_log_panel()">显示/隐藏日志栏
+				<li id="free_placement_menu" class="unchecked" onclick="request_free_placement()">测试 / 自由摆棋（申请）
+			</menu>
+		</details>
+		<details>
+			<summary aria-label="辅助表"><img src="/images/wooden-sign.svg" alt=""></summary>
+			<menu>
+				<li onclick="open_dialog('turn_dialog')">回合进度表
+				<li onclick="open_dialog('reinforce_dialog')">增援表
+				<li onclick="open_dialog('reinforce_tray_dialog')">增援托盘
+				<li onclick="open_dialog('replace_dialog')">补员表
+				<li onclick="open_dialog('terrain_dialog')">地形效果表
+				<li onclick="open_dialog('victory_dialog')">胜利点
+				<li onclick="open_dialog('loss_dialog')">战损统计
+			</menu>
+		</details>
+	</div>
+</header>
+
+<section id="formation_panel" aria-label="编队">
+	<div class="panel_title">编队</div>
+	<div id="formation_list"></div>
+	<div id="formation_bottom">
+		<div id="phase_actions"></div>
+		<div id="formation_card"></div>
+		<div id="hex_status"></div>
+	</div>
+</section>
+
+<aside>
+	<div id="roles">
+		<div class="role" id="role_Axis">
+			<div class="role_name">轴心</div>
+			<div class="role_stat" id="axis_stat"></div>
+			<div class="role_user"></div>
+		</div>
+		<div class="role" id="role_Allied">
+			<div class="role_name">苏军</div>
+			<div class="role_stat" id="allied_stat"></div>
+			<div class="role_user"></div>
+		</div>
+	</div>
+	<div id="turn_info"></div>
+	<div id="log"></div>
+</aside>
+
+<div id="stack_tooltip" hidden></div>
+<main data-min-zoom="0.2" data-max-zoom="5">
+	<div id="mapwrap">
+		<div id="map"></div>
+	</div>
+</main>
+
+<dialog id="turn_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>回合进度表</span><button type="button" onclick="close_dialog('turn_dialog')">✕</button></div>
+	<div class="dialog_body" id="turn_dialog_body"></div>
+</dialog>
+<dialog id="reinforce_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>增援表 · 剧本 5.1</span><button type="button" onclick="close_dialog('reinforce_dialog')">✕</button></div>
+	<div class="dialog_body" id="reinforce_dialog_body"></div>
+</dialog>
+<dialog id="replace_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>补员点数表</span><button type="button" onclick="close_dialog('replace_dialog')">✕</button></div>
+	<div class="dialog_body" id="replace_dialog_body"></div>
+</dialog>
+<dialog id="terrain_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>地形效果表（TEC）</span><button type="button" onclick="close_dialog('terrain_dialog')">✕</button></div>
+	<div class="dialog_body" id="terrain_dialog_body"></div>
+</dialog>
+<dialog id="choice_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>战斗选择</span></div>
+	<div class="dialog_body" id="choice_dialog_body"></div>
+</dialog>
+<dialog id="victory_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>胜利点</span><button type="button" onclick="close_dialog('victory_dialog')">✕</button></div>
+	<div class="dialog_body" id="victory_dialog_body"></div>
+</dialog>
+<dialog id="loss_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>战损统计</span><button type="button" onclick="close_dialog('loss_dialog')">✕</button></div>
+	<div class="dialog_body" id="loss_dialog_body"></div>
+</dialog>
+<dialog id="formation_dialog" class="bcs_dialog formation_dialog">
+	<div class="dialog_head"><span>编队详情</span><button type="button" onclick="close_dialog('formation_dialog')">✕</button></div>
+	<div id="formation_tabs" class="formation_tabs"></div>
+	<div class="dialog_body" id="formation_dialog_body"></div>
+</dialog>
+<dialog id="reinforce_tray_dialog" class="bcs_dialog">
+	<div class="dialog_head"><span>增援托盘</span><button type="button" onclick="close_dialog('reinforce_tray_dialog')">✕</button></div>
+	<div class="dialog_body" id="reinforce_tray_dialog_body"></div>
+</dialog>
+</body>
+</html>

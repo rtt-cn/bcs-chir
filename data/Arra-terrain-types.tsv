@@ -1,0 +1,9 @@
+﻿# BCS 阿拉库尔 TEC 摘要，供后续移动规则读取。
+地形	英文	颜色	徒步	战术	卡车	战斗	阻挡	关键
+开阔	开阔 Open	#E2D6A2	1	1	2			
+树林	树林 Woods	#5E8F45	1	4MP&STOP	4MP&STOP	是	是	
+丘陵	丘陵 Hill	#C4A56A	1	2	3	是	是	
+村庄	村庄 Village	#CE8A5C				是	是	
+城市	城市 City	#9E4630				是	是	是
+沼泽	沼泽 Marsh	#7C9C8C	All	P	P	是		
+湖泊	湖泊 Lake	#4E93CF						

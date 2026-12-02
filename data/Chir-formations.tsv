@@ -1,0 +1,18 @@
+﻿编队	阵营	显示名	中文名	师徽	兵种	激活标记	棋子数	含指挥所	指挥半径	二次激活	队属炮兵
+119Rfl	苏军	119Rfl	第119步兵师	苏联/Chir/RedArmy.png		Sov-119-RD.png	22	是	6	5	2
+1Tk	苏军	1Tk	第1坦克军	苏联/Chir/RedArmy.png		Sov-1-TC.png	23	是	8	4	1
+258Rfl	苏军	258Rfl	第258步兵师	苏联/Chir/RedArmy.png		Sov-258-RD.png	10	是	6	5	2
+333Rfl	苏军	333Rfl	第333步兵师	苏联/Chir/RedArmy.png		Sov-333-RD.png	24	是	6	5	2
+3Cav	苏军	3Cav	近卫第3骑兵军	苏联/Chir/Gd.png		Sov-3-CC.png	9	是	5	5	1
+47Gd	苏军	47Gd	近卫第47步兵师	苏联/Chir/Gd.png		Sov-47-GD.png	10	是	5	5	2
+5Mech	苏军	5Mech	第5机械化军	苏联/Chir/RedArmy.png		Sov-5-MC.png	17	是	8	5	1
+7Tk	苏军	7Tk	第7坦克军	苏联/Chir/RedArmy.png		Sov-7-TC.png	20	是	8	4	1
+独立	苏军	独立	独立单位	苏联/Chir/RedArmy.png			2	否			
+Arty	苏军	炮兵	炮兵资产		炮兵		5	否			
+11Pz	轴心	11Pz	第11装甲师			Axis-11-PzD.png	22	是	12	3	3
+336Inf	轴心	336Inf	第336步兵师	轴心/Chir/336Inf.jpg		Axis-336-Div.png	22	是	8	4	3
+7Fld	轴心	7Fld	第7空军野战师	轴心/Chir/7Fld.jpg		Axis-7-Fld-Div.png	12	是	6	6	1
+Adam	轴心	Adam	Adam 战斗群			Axis-Adam-KG.png	25	是	8	5	1
+独立	轴心	独立	独立单位				2	否			
+Stpfld	轴心	Stpfld	Stumpfeld 战斗群			Axis-Stpfld-KG.png	27	是	8	6	1
+Arty	轴心	炮兵	炮兵资产		炮兵		5	否			
